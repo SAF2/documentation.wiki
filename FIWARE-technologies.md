@@ -9,5 +9,6 @@
 * [Summary of FI-WARE GEs Open Specifications](https://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/Summary_of_FIWARE_Open_Specifications): Here you will find the list of the available FIWARE Open Specifications of GEs, grouped by FIWARE chapter. Each specification includes information about the scope, behaviour and intended use of the GE, signature and behaviour of operations linked to APIs, description of protocols that support interoperability with other GE or third party products, etc.
 * [Summary of FI-WARE API Open Specifications](https://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/Summary_of_FI-WARE_API_Open_Specifications): Here you will find the list of FIWARE Open API specifications structured by FIWARE chapters, linking to a detailed description.
 * Presentations:
+
     ** One
     ** Two
