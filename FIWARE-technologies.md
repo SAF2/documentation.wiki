@@ -8,9 +8,9 @@
 * [FIWARE Ops site](http://www.fiware.org/fiware-operations/): Here you will find additional information about FIWARE Ops suite of tools.
 * [Summary of FI-WARE GEs Open Specifications](https://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/Summary_of_FIWARE_Open_Specifications): Here you will find the list of the available FIWARE Open Specifications of GEs, grouped by FIWARE chapter. Each specification includes information about the scope, behaviour and intended use of the GE, signature and behaviour of operations linked to APIs, description of protocols that support interoperability with other GE or third party products, etc.
 * [Summary of FI-WARE API Open Specifications](https://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/Summary_of_FI-WARE_API_Open_Specifications): Here you will find the list of FIWARE Open API specifications structured by FIWARE chapters, linking to a detailed description.
-* Presentations:
+* Presentations (from FRACTALS accelerator):
 
-[FIWARE-FISPACE technical presentation (from FRACTALS accelerator)](http://gitlab.atosresearch.eu/ari/fractals/raw/master/wiki/presentations/FRACTALS_FIWARE_FIspace_Technical_presentation.pdf)
+[FIWARE-FISPACE technical presentation](http://gitlab.atosresearch.eu/ari/fractals/raw/master/wiki/presentations/FRACTALS_FIWARE_FIspace_Technical_presentation.pdf)
 
 [FIware Generic Enablers technical overview](http://gitlab.atosresearch.eu/ari/fractals/raw/master/wiki/presentations/FRACTALSGEs_presentation_technical.pdf
 
