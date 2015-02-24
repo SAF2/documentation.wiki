@@ -16,4 +16,4 @@
 [FIware Developing your first application using FIWARE](http://www.slideshare.net/fermingalan/developing-your-first-application-using-fi-ware-20130903)
 
 2. Another item
-⋅⋅* Unordered sub-list. 
+  * Unordered sub-list. 
