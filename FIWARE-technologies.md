@@ -12,6 +12,6 @@
 
 [FIWARE-FISPACE technical presentation](http://gitlab.atosresearch.eu/ari/fractals/raw/master/wiki/presentations/FRACTALS_FIWARE_FIspace_Technical_presentation.pdf)
 
-[FIware Generic Enablers technical overview](http://gitlab.atosresearch.eu/ari/fractals/raw/master/wiki/presentations/FRACTALSGEs_presentation_technical.pdf
+[FIware Generic Enablers technical overview](http://gitlab.atosresearch.eu/ari/fractals/raw/master/wiki/presentations/FRACTALSGEs_presentation_technical.pdf)
 
 [FIware Developing your first application using FIWARE](http://www.slideshare.net/fermingalan/developing-your-first-application-using-fi-ware-20130903)
