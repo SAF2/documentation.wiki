@@ -10,4 +10,4 @@ If you have some additional or more concrete question related to the development
 
 ## [FISPACE Platform](https://github.com/SAF2/documentation/wiki/FISPACE-platform)
 
-## Software development guidelines and best practices
+## [Software development guidelines](https://github.com/SAF2/documentation/wiki/Software-development-guidelines)
