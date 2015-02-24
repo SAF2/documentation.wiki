@@ -20,4 +20,7 @@ If you have some additional or more concrete question related to the development
 * [Summary of FI-WARE API Open Specifications](https://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/Summary_of_FI-WARE_API_Open_Specifications): Here you will find the list of FIWARE Open API specifications structured by FIWARE chapters, linking to a detailed description. 
 
 ## FISPACE platform
+
+* [About FISPACE platform](http://www.fispace.eu/whatisfispace.html): Here you will find an overview of FISPACE platform, including what it is, why to use it, and how it works.
+
 ## Software development guidelines and best practices
