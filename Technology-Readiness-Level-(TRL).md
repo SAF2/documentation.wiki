@@ -2,12 +2,12 @@ The Technology Readiness Level (TRL) is a measure of the maturity of a given tec
 
 | Technology readiness level        | Description           | Supporting information  |
 | ------------- |:-------------:| -----:|
-| 1. Basic principles observed and reported      | right-aligned | $1600 |
-| 2. Technology concept and/or application formulated      | centered      |   $12 |
-| 3. Analytical and experimental critical function and/or characteristic proof of concept | are neat      |    $1 |
-| 4. Component and/or breadboard validation in laboratory environment | adfas | dfadsfa |
-| 5. Component and/or breadboard validation in relevant environment | fadfads | ffadsf |
-| 6. System/subsystem model or prototype demonstration in a relevant environment | fadsfads | fasdfasd |
-| 7. System prototype demonstration in an operational environment | fadsfadsf | fadsfads |
-| 8. Actual system completed and qualified through test and demonstration | fadsfas | fadsfasd |
-| 9. Actual system proven through successful mission operations | fadsfadsf | fadsfasd |
+| 1. Basic principles observed and reported      | Lowest level of technology readiness. Scientific research begins to be translated into applied research and development (R&D). Examples might include paper studies of a technology’s basic properties. | $1600 |
+| 2. Technology concept and/or application formulated      | Invention begins. Once basic principles are observed, practical applications can be invented. Applications are speculative, and there may be no proof or detailed analysis to support the assumptions. Examples are limited to analytic studies.      |   $12 |
+| 3. Analytical and experimental critical function and/or characteristic proof of concept | Active R&D is initiated. This includes analytical studies and laboratory studies to physically validate the analytical predictions of separate elements of the technology. Examples include components that are not yet integrated or representative.     |    $1 |
+| 4. Component and/or breadboard validation in laboratory environment | Basic technological components are integrated to establish that they will work together. This is relatively “low fidelity” compared with the eventual system. Examples include integration of “ad hoc” hardware in the laboratory. | dfadsfa |
+| 5. Component and/or breadboard validation in relevant environment | Fidelity of breadboard technology increases significantly. The basic technological components are integrated with reasonably realistic supporting elements so they can be tested in a simulated environment. Examples include “high-fidelity” laboratory integration of components. | ffadsf |
+| 6. System/subsystem model or prototype demonstration in a relevant environment | Representative model or prototype system, which is well beyond that of TRL 5, is tested in a relevant environment. Represents a major step up in a technology’s demonstrated readiness. Examples include testing a prototype in a high-fidelity laboratory environment or in a simulated operational environment. | fasdfasd |
+| 7. System prototype demonstration in an operational environment | Prototype near or at planned operational system. Represents a major step up from TRL 6 by requiring demonstration of an actual system prototype in an operational environment (e.g., in an aircraft, in a vehicle, or in space). | fadsfads |
+| 8. Actual system completed and qualified through test and demonstration | Technology has been proven to work in its final form and under expected conditions. In almost all cases, this TRL represents the end of true system development. Examples include developmental test and evaluation (DT&E) of the system in its intended weapon system to determine if it meets design specifications. | fadsfasd |
+| 9. Actual system proven through successful mission operations | Actual application of the technology in its final form and under mission conditions, such as those encountered in operational test and evaluation (OT&E). Examples include using the system under operational mission conditions. | fadsfasd |
