@@ -1,4 +1,4 @@
-## Technical documentation
+## Technical documentation and links
 * [About FIWARE platform](http://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/FIWARE_Frequently_Asked_Questions_(FAQ)#About_the_FIWARE_platform): Here you will find information about what is FIWARE, what are GEs, how to use FIWARE, licensing information, etc.
 * [About FIWARE Lab](http://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/FIWARE_Frequently_Asked_Questions_(FAQ)#About_the_FIWARE_platform): Here you will find information about what is FIWARE Lab, how to use FIWARE lab, the resources that can be provided, etc.
 * [About FIWARE Ops suite of tools](http://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/FIWARE_Frequently_Asked_Questions_(FAQ)#About_the_FIWARE_Ops_suite_of_tools): Here you will find information about what is FIWARE Ops
