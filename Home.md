@@ -6,7 +6,7 @@ The wiki also includes a FAQ section to avoid asking the same question by differ
 
 If you have some additional or more concrete question related to the development of your prototype, please create an issue describing your problem. This issue will be forwarded to the SAF2 technical team, and they will provide an answer directly or redirect the question to the appropriate expert and then provide the answer. SMEs and Web Entrepreneurs will be able to track the status of the problem, and additionally these issues and responses will be public so others having the same or similar problem can solve it directly.
 
-## [FIWARE technologies](https://github.com/SAF2/documentation/wiki/FIWARE-technologies)
+## [FIWARE Technologies](https://github.com/SAF2/documentation/wiki/FIWARE-technologies)
 
 ## [FISPACE Platform](https://github.com/SAF2/documentation/wiki/FISPACE-platform)
 
