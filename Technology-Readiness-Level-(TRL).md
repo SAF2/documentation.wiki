@@ -1,0 +1,1 @@
+Technology readiness level is a measure of the maturity of a software product. There are different definitions of the TRL levels, so we will use an adapted version of the EC recommendation. 
