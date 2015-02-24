@@ -1,0 +1,1 @@
+This page provides software development guidelines and best practices that can help developers to facilitate the development tasks and to produce high-quality software.
