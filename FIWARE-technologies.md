@@ -9,6 +9,9 @@
 * [Summary of FI-WARE GEs Open Specifications](https://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/Summary_of_FIWARE_Open_Specifications): Here you will find the list of the available FIWARE Open Specifications of GEs, grouped by FIWARE chapter. Each specification includes information about the scope, behaviour and intended use of the GE, signature and behaviour of operations linked to APIs, description of protocols that support interoperability with other GE or third party products, etc.
 * [Summary of FI-WARE API Open Specifications](https://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/Summary_of_FI-WARE_API_Open_Specifications): Here you will find the list of FIWARE Open API specifications structured by FIWARE chapters, linking to a detailed description.
 * Presentations:
-     [FIWARE-FISPACE technical presentation (from FRACTALS accelerator)](http://gitlab.atosresearch.eu/ari/fractals/raw/master/wiki/presentations/FRACTALS_FIWARE_FIspace_Technical_presentation.pdf)
-     [FIware Generic Enablers technical overview](http://gitlab.atosresearch.eu/ari/fractals/raw/master/wiki/presentations/FRACTALSGEs_presentation_technical.pdf)
-     [FIware Developing your first application using FIWARE](http://www.slideshare.net/fermingalan/developing-your-first-application-using-fi-ware-20130903)
+
+[FIWARE-FISPACE technical presentation (from FRACTALS accelerator)](http://gitlab.atosresearch.eu/ari/fractals/raw/master/wiki/presentations/FRACTALS_FIWARE_FIspace_Technical_presentation.pdf)
+
+[FIware Generic Enablers technical overview](http://gitlab.atosresearch.eu/ari/fractals/raw/master/wiki/presentations/FRACTALSGEs_presentation_technical.pdf
+
+[FIware Developing your first application using FIWARE](http://www.slideshare.net/fermingalan/developing-your-first-application-using-fi-ware-20130903)
