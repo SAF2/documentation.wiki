@@ -3,7 +3,7 @@ Most of the guidelines presented in this section are extracted and summarised fr
 Additionally, some of these guidelines are based on the Development, release and testing procedures online document of MyGrid project.
 
 ## General rules
-**Use English** – Results of whole work in FOODIE will be used and maintained in a multilingual context, because of that please use English in both source code (i.e. names of variables) and documentation
+**Use English** – Results of whole work in the project will be used and maintained in a multilingual context, because of that please use English in both source code (i.e. names of variables) and documentation
 
 **Keep your code simple** – Please keep in mind the code is written once but read many times
 
@@ -91,7 +91,7 @@ All available logging systems introduce several levels of logging. It is importa
 
 **DEBUG** – These messages are produced by code added to debug an application for tracing its flow or internal data.
 
-There are several Java libraries which offer logging features, including: Log4J, Apache Commons Logging  and java.util.logging. We recommend using Log4J as a logging facility in FOODIE implementation as this is the most widely used and flexible library.
+There are several Java libraries which offer logging features, including: Log4J, Apache Commons Logging  and java.util.logging. We recommend using Log4J as a logging facility in project's implementation as this is the most widely used and flexible library.
 
 The Gn3 software developer best practice guide [Marek Lewandowski Antoine Delvaux Tihana Zuljevic Candido Rodriguez Rade Martinovic Spass Kostov Ognjen Blagojevic Branko Marovic, Marcin Wrzos and Waldemar Zurowski. Gn3 software developer best practice guide 2.0. online: [here](http://www.geant.net/Media_Centre/Media_Library/Media%20Library/GN3-09-186v4_Software_Developer_Best_Practices_Guide_2.0.pdf), 2010.] contains several recommendations regarding logging practice:
 
