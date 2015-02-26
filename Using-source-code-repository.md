@@ -4,8 +4,23 @@ While working with source code repositories one should remember about few basic 
 ## What to store
 Everything that is necessary to do a build should be in the repository including not only code but also test scripts,properties files, database schema, install scripts, and any third party libraries (which are not handled by Maven's dependency management). That is, as stated by Fowler [Martin Fowler. Continuous Integration. Technical report, ThoughtWorks, May 2006], it should be possible to walk up to the project with a virgin machine, do a checkout, and be able to fully build the system.
 
+Source code repository is the primary area of storage for the project artefacts and should contain:
++ Source code
++ Test scripts
++ Database scripts
++ Installation scripts
++ Project schemas
++ External libraries (if and only if Maven dependency management cannot handle them)
+
+
 ## What not to store
 Repository must not contain any direct results of the build i.e. jar/war files, logs etc. In case of Maven driven projects, adding the target folder to .gitignore solves most of the problems. For Maven projects you should also ignore Eclipse's project files (.project, .classpath, .settings) - as they are dynamically created and updated by the [m2eclipse plugin](http://m2eclipse.sonatype.org/).
+
+Developers must not commit to the repository the following artefacts:
++ Results of builds (.jar, .war files, logs)
++ External libraries that can be handled by Maven dependency management
++ IDE’s project and configuration files
+
 
 ## Branches
 Branches are used to manage work that may be later merged back into the main trunk or originating branch. Using branches helps preserve the integrity of the trunk.
