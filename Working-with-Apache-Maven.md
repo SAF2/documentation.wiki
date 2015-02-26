@@ -5,9 +5,9 @@ The following list of advices should help to avoid various problems which new Ma
 
 + In order to avoid potential problems at the later stage of development it is recommended to install Maven in a path that does not contain any white spaces;
 
-1. It is recommended to include the following code analysis tools into the build lifecycle of all Java-based projects
++ It is recommended to include the following code analysis tools into the build lifecycle of all Java-based projects
 
-* Findbugs ([link](http://mojo.codehaus.org/findbugs-maven-plugin/)) - detects common bugs in the code using static code analysis
+++ Findbugs ([link](http://mojo.codehaus.org/findbugs-maven-plugin/)) - detects common bugs in the code using static code analysis
 * PMD ([link](http://maven.apache.org/plugins/maven-pmd-plugin/)) - also detects common errors in Java code
 * Cobertura ([link](http://mojo.codehaus.org/cobertura-maven-plugin/)) - generates reports showing which parts of code are covered with automated tests
 * Checkstyle ([link](http://maven.apache.org/plugins/maven-checkstyle-plugin/)) - it makes easier to use the same coding style across the project
