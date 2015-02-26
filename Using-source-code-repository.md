@@ -1,1 +1,21 @@
-sdfadf
+# Using source code repository
+While working with source code repositories one should remember about few basic rules starting from what should be stored in Git to project repository layout.
+
+## What to store
+Everything that is necessary to do a build should be in the repository including not only code but also test scripts,properties files, database schema, install scripts, and any third party libraries (which are not handled by Maven's dependency management). That is, as stated by Fowler [Martin Fowler. Continuous Integration. Technical report, ThoughtWorks, May 2006], it should be possible to walk up to the project with a virgin machine, do a checkout, and be able to fully build the system.
+
+## What not to store
+Repository must not contain any direct results of the build i.e. jar/war files, logs etc. In case of Maven driven projects, adding the target folder to .gitignore solves most of the problems. For Maven projects you should also ignore Eclipse's project files (.project, .classpath, .settings) - as they are dynamically created and updated by the [m2eclipse plugin](http://m2eclipse.sonatype.org/).
+
+## Branches
+Branches are used to manage work that may be later merged back into the main trunk or originating branch. Using branches helps preserve the integrity of the trunk.
+
+There are two basic scenarios for using branches:
+* Feature branches – used to implement particular feature which might not be ready before next release. Name of given branch should start with a word ”feature” and contain identification of JIRA issue which describes given feature, e.g., feature_PROJECT_IDENTIFIER-1.
+* Bugfix branches – each new release should result in creation of branch which contain a stable, editable snapshot of software at the time of release. This branch would be the base for further maintenance releases. Bugfix branches names should start with a prefix ”bugfix” followed by the particular version number associated with release e.g. bugfix_1_0.
+
+## Tags
+Used for bookmarking or taking reference (non-editable) snapshots.
+
+Tags are used to mark specific releases or phases of development, in order to be able to retrieve and inspect a past release exactly as it was. Unlike branches, tags do not impose any maintenance costs, so they should be used liberally in order to track the release history.
+
