@@ -19,6 +19,7 @@ Finally, testers (i.e, different users from the developer(s) who did the impleme
 
 ## Basic JIRA workflow
 
+![Basic JIRA workflow](https://github.com/marekel/img/blob/master/JIRA_workflow.png)
 
 ## Using JIRA with FishEye
 JIRA can be integrated with other useful tools like FishEye and Crucible. The rules governing this link are straightforward:
