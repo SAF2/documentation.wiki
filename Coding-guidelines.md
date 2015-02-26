@@ -4,8 +4,11 @@ Additionally, some of these guidelines are based on the Development, release and
 
 ## General rules
 **Use English** – Results of whole work in FOODIE will be used and maintained in a multilingual context, because of that please use English in both source code (i.e. names of variables) and documentation
+
 **Keep your code simple **– Please keep in mind the code is written once but read many times
+
 **Keep the implementation simple** – "Smart" tricks, hacks or optimisations should always be avoided, unless there are specific functional requirements related to them
+
 **Avoid repetition** – If given piece of the code is duplicated, you should encapsulate it and create new class/method/function
 
 Some other complementary recommendations are:
