@@ -1,4 +1,20 @@
 # Issue management guidelines
+## JIRA
+
+JIRA is a tool developed by Atlassian company. The core functionality of JIRA is related to issue tracking. Other features combined with numerous add-ons extend the possibilities of JIRA so it can be used for example as a:
+* Project management tool 
+* Source code review tool
+* Workflow tool
+* Task board
+* Test planner
+* Source of software development metrics
+* Release notes generator
+JIRA reveals all its features when it is used regularly and consequently (each developer follows the agreed workflow). 
+
+![JIRA burndown example](https://github.com/marekel/img/blob/master/JIRA_burndown.png)
+
+![JIRA Scrum support example](https://github.com/marekel/img/blob/master/JIRA_Scrum.png)
+
 ## General guidelines
 Issues related to new features should be created by a person responsible for development of given module and then assigned to particular developers.
 All problems encountered in the software should be reported as bugs in the issue tracker, no matter how small they seem. Bug reporter should comply to the following simple principles:
