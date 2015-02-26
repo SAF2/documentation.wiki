@@ -1,5 +1,11 @@
 # Working with Apache Maven
-Apache Maven is a build system for Java-based software.
+Apache Maven is a software project management and comprehension tool. Based on the concept of a project object model (POM), Maven can manage a project's build, reporting and documentation from a central piece of information.
+The pom.xml file is the core of a project's configuration in Maven. It is a single configuration file that con-tains the majority of information required to build a project in just the way you want. The POM is huge and can be daunting in its complexity, but it is not necessary to understand all of the intricacies just yet to use it effectively.
+
+In the most basic form, a POM file has the following structure:
+
+![POM](https://github.com/marekel/img/blob/master/POM.png)
+
 
 The following list of advices should help to avoid various problems which new Maven user may encounter.
 
