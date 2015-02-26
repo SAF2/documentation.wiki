@@ -63,5 +63,5 @@ Comments in the source code
 * When using static variables you should describe why they are declared static
 * Code that has been ”commented out” should be explained or removed
 * All class files should contain formally required comments, as copyright header or author name
-**  Comments in the beginning of the class should clearly state about role and responsibility of given class
+* Comments in the beginning of the class should clearly state about role and responsibility of given class
 * All classes, interfaces and, public and non-trivial internal methods should contain a descriptive documentation
