@@ -3,7 +3,7 @@ Apache Maven is a build system for Java-based software.
 
 The following list of advices should help to avoid various problems which new Maven user may encounter.
 
-1. In order to avoid potential problems at the later stage of development it is recommended to install Maven in a path that does not contain any white spaces;
++ In order to avoid potential problems at the later stage of development it is recommended to install Maven in a path that does not contain any white spaces;
 
 1. It is recommended to include the following code analysis tools into the build lifecycle of all Java-based projects
 
