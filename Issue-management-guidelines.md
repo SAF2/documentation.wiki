@@ -17,6 +17,9 @@ Developers should provide a reference to unit test or document describing the te
 
 Finally, testers (i.e, different users from the developer(s) who did the implementation of an issue) should work through the JIRA issues for the release marked as Resolved. These are tested to confirm they are solved, and if fixed marked as Closed, otherwise re-opened.
 
+## Basic JIRA workflow
+
+
 ## Using JIRA with FishEye
 JIRA can be integrated with other useful tools like FishEye and Crucible. The rules governing this link are straightforward:
 Before starting any code changes you must have a JIRA issue created, corresponding to the changes that you have to make.
