@@ -34,3 +34,8 @@ Used for bookmarking or taking reference (non-editable) snapshots.
 
 Tags are used to mark specific releases or phases of development, in order to be able to retrieve and inspect a past release exactly as it was. Unlike branches, tags do not impose any maintenance costs, so they should be used liberally in order to track the release history.
 
+
+## Git
+Git is free and open source distributed version control system. In opposite to centralized version control systems it supports multiple workflows (creating local branches that are independent on each other) and local staging. Because there is no a central server, each developer possesses entire copy of the whole re-pository. Elimination of the single point of failure significantly increases the security of the repository. Lo-cal staging means that even different parts of a single file can be committed independently [06]. Since majority of operations is performed locally, Git is definitely faster than other centralized systems. Be-cause of all its features, Git is not recommended for projects implemented by a single developer.
+
+![Pulling from Git](https://github.com/marekel/img/blob/master/GIT_pulling.png)
