@@ -10,4 +10,4 @@ High quality of the developed software is undoubtedly one of the most important 
 
 [Using source code repository](https://github.com/SAF2/documentation/wiki/Using-source-code-repository)
 
-[Working with Apache Maven](https://confluence.man.poznan.pl/community/display/FOOD/Working+with+Apache+Maven)
+[Working with Apache Maven](https://github.com/SAF2/documentation/wiki/Working-with-Apache-Maven)
