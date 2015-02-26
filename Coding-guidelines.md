@@ -45,11 +45,17 @@ Below you will find set of suggestions mostly related to Java development, some 
 * Use tools like Findbugs and PMD often, this should help to keep your code clean
 
 Class and Interface declarations should be organised in the following order:
+
 1. Class/Interface documentation.
+
 2. Class or interface statement
+
 3. Class (static) variables in the order public, protected, package (no access modifier), private.
+
 4. Instance variables in the order public, protected, package (no access modifier), private.
+
 5. Constructors.
+
 6. Methods (no specific order).
 
 ## Comments in the source code
