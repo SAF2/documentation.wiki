@@ -53,7 +53,7 @@ Class and Interface declarations should be organised in the following order:
 5. Constructors.
 6. Methods (no specific order).
 
-Comments in the source code
+### Comments in the source code
 
 * Comments should be in English
 * Avoid any comments that are likely to become outdated as the code evolves
@@ -65,3 +65,27 @@ Comments in the source code
 * All class files should contain formally required comments, as copyright header or author name
 * Comments in the beginning of the class should clearly state about role and responsibility of given class
 * All classes, interfaces and, public and non-trivial internal methods should contain a descriptive documentation
+
+### Exception handling and logging
+Most of the remarks presented in this section refers to Java development.
+* Do not use null or similar value as an indicator of error. Instead of doing so, appropriate exception should be thrown.
+* Avoid ambiguous use of try-catch blocks, catch specific exception (not general once like java.lang.Exception) and handle them appropriately.
+* Catch block should not both log and throw another exception, because this doubles the log.
+* Do not use System.out or System.err (especially in web applications), use appropriate logging facility, e.g., log4j or java.util.logging.
+
+More examples on exception handling are also described by McCune [Tim McCune. Exception-handling antipatterns. online: http://today.java.net/pub/a/today/2006/04/06/exception-handling-antipatterns.html, 2006.]. As it was mentioned all caught exception should be properly handled and logged.
+All available logging systems introduce several levels of logging. It is important to understand the meaning of each of those levels. The most important are described below.
+**FATAL **– Serious errors that are likely to lead to premature application termination, e.g., lack of memory, lost database connection.
+**ERROR **– Errors in the regular operation of the system which prevent normal program execution but are likely to allow the application to continue running.
+**WARN **– Should be used to record transient problems or undesirable, unexpected or potentially harmful situations that are not necessarily errors.
+**INFO **– Describes interesting runtime events, like startup, shutdown, receipt of user request. These messages should inform on the progress of the application at coarse-grained level during its normal operation.
+**DEBUG **– These messages are produced by code added to debug an application for tracing its flow or internal data.
+There are several Java libraries which offer logging features, including: Log4J, Apache Commons Logging  and java.util.logging. We recommend using Log4J as a logging facility in FOODIE implementation as this is the most widely used and flexible library.
+
+The Gn3 software developer best practice guide [Marek Lewandowski Antoine Delvaux Tihana Zuljevic Candido Rodriguez Rade Martinovic Spass Kostov Ognjen Blagojevic Branko Marovic, Marcin Wrzos and Waldemar Zurowski. Gn3 software developer best practice guide 2.0. online: http://www.geant.net/Media_Centre/Media_Library/Media%20Library/GN3-09-186v4_Software_Developer_Best_Practices_Guide_2.0.pdf, 2010.] contains several recommendations regarding logging practice:
+* When logging, related data should be logged in a single message this help to understand what is happening during debugging.
+* Logging system should be configured to inform not only about error message and stack trace. Log needs to contain information about date and time of the event.
+* Log relevant and meaningful information only.
+* Avoid logging at frequently or iteratively executed spots.
+* Direct messages to different loggers according to purpose.
+* Wrap time-consuming log messages in conditional statements e.g. if (logger.isDebugEnabled())
