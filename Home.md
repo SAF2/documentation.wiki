@@ -14,4 +14,4 @@ If you have some additional or more concrete question related to the development
 
 ## [FAQ](https://github.com/SAF2/documentation/wiki/FAQ)
 
-**Note: if you need to ask a particular technical question, which is not covered or clear to you after reading the appropriate documentation, please follow the steps described here for creating a ticket for the technical team.**
+**Note: if you need to ask a particular technical question, which is not covered or clear to you after reading the appropriate documentation, please follow the steps described [here](https://github.com/SAF2/documentation/wiki/FAQ) for creating a ticket for the technical team.**
