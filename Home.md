@@ -1,6 +1,6 @@
 Welcome to the SAF2 wiki for technical information!
 
-This wiki provides technical information that can support SMEs and Web Entrepreneurs from SmartAgriFood2 during the first phase of the mentoring and milestone programme devoted to the development of the ICT product prototype. This information includes descriptions and links about FIWARE technologies, FISPACE platform, and software development guidelines and best practices.
+This wiki provides technical information that can support SMEs and Web Entrepreneurs from SmartAgriFood2 during the first phase of the mentoring and milestone programme devoted to the development of the ICT product prototype. This information includes descriptions and links about FIWARE technologies, FISPACE platform, technology readiness levels (TRLs), software development guidelines and best practices.
 
 The wiki also includes a FAQ section to avoid asking the same question by different SMEs.
 
