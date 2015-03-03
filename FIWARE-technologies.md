@@ -12,8 +12,11 @@
 
 ## Presentations (from FRACTALS accelerator):
 * [FIWARE-FISPACE technical presentation](http://gitlab.atosresearch.eu/ari/fractals/raw/master/wiki/presentations/FRACTALS_FIWARE_FIspace_Technical_presentation.pdf)
-* [FIware Generic Enablers technical overview](http://gitlab.atosresearch.eu/ari/fractals/raw/master/wiki/presentations/FRACTALSGEs_presentation_technical.pdf)
-* [FIware Developing your first application using FIWARE](http://www.slideshare.net/fermingalan/developing-your-first-application-using-fi-ware-20130903)
+* [FIWARE Generic Enablers technical overview](http://gitlab.atosresearch.eu/ari/fractals/raw/master/wiki/presentations/FRACTALSGEs_presentation_technical.pdf)
+* [Developing your first application using FIWARE](http://www.slideshare.net/fermingalan/developing-your-first-application-using-fi-ware-20130903)
+* [Managing Context Information at Large Scale](http://www.slideshare.net/FI-WARE/orioncontextbroker-presentationdraft20141007141007111519conversiongate01?related=1)
+* [Monetize your apis and datasets or make them available as open data](http://www.slideshare.net/amagan/monetize-your-ap-is-and-datasets-or-make-them-available-as-open-data?related=1)
+* [How to use FIWARE-lab](http://www.slideshare.net/flopezaguilar/setting-up-your-virtual-infrastructure-using-fi-lab-cloud-32388357?related=3)
 
 ## Videos (from FRACTALS accelerator):
 * [Start your business with FIWARE](https://www.youtube.com/playlist?list=PLR9elAI9JscTRPzMcDfGcyZ3fjtbOhVkO)
