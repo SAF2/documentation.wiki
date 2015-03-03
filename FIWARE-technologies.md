@@ -22,3 +22,4 @@
   * [The WONDERS of FIWARE: How and why to use it](https://www.youtube.com/watch?v=MB_nRYBjR94&list=PLUw2qTVIW5xwQCrhM6rHDBSy-Na5Rqt1i#t=80)
   * [Training videos for SME Developers and FIWARE Accelerator Projects](https://www.fi-xifi.eu/news/eventview/article/training-videos-for-sme-developers-and-fiware-accelerator-projects.html)
   * [I am a startup, why should I use FIWARE labs](https://www.youtube.com/watch?v=LH7oaakpte4)
+* [How to develop context aware apps with Context Broker GE](http://)
