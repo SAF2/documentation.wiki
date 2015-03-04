@@ -1,6 +1,6 @@
 This is the Frequently Asked Question page. It may be updated as new common questions are identified.
 
-*How can I ask a particular technical question or how can I ask for assistance with a particular problem that I have after reading the relevant documentation?
+* How can I ask a particular technical question or how can I ask for assistance with a particular problem that I have after reading the relevant documentation?
 
 Please create a ticket describing your question or problem in SAF2 ticketing system. This ticket will be automatically sent to SAF2 technical team, which will try to answer you directly or will try solve your issue with the relevant expert and then provide you with the answer. In the case of complex issues, you may need to be put in contact directly with the expert.  
 
