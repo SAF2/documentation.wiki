@@ -23,3 +23,7 @@ http://www.youtube.com/watch?v=MB_nRYBjR94
 * Is there any onsite FIWARE Training?
  
 Sure! FIWARE is organising a different set of Bootcamps through all Europe. These are two-day events in which FIWARE experts provide hands-on the platform and basic training to start working with the technology. Check the [calender](http://www.fiware.org/eventomultisede/)
+
+* Which programming languages are supported by the FIWARE GE's and the FIspace Platform?
+
+Any programming language can be used since most of the GEs use REST. However, if you intend to use the FIspace platform the widget to be uploaded in the FIspace store and to be displayed by frontend, needs to be a W3C compliant widget. In addition, a FIspace backend application needs to be able to expose a REST API for communicating with the FIspace platform. More information about FIspace development [here](http://dev.fispace.eu/doc/wiki/Home).
