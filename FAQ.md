@@ -14,7 +14,12 @@ FIWARE is an innovative, open cloud-based infrastructure for cost-effective crea
 
 http://www.youtube.com/watch?v=MB_nRYBjR94
 
-* How do I learn to use FIWARE online
+* How do I learn to use FIWARE online?
 
 1. FIWARE Academy. The e-learning platform (http://edu.fiware.org/)
 1. FIWARE Lab. A free and live instance of FIWARE available to developers for free experimentation of the technology (https://account.lab.fiware.org/)
+
+
+* Is there any onsite FIWARE Training?
+ 
+Sure! FIWARE is organising a different set of Bootcamps through all Europe. These are two-day events in which FIWARE experts provide hands-on the platform and basic training to start working with the technology. Check the [calender](http://www.fiware.org/eventomultisede/)
