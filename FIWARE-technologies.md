@@ -18,7 +18,7 @@
 * [Monetize your apis and datasets or make them available as open data](http://www.slideshare.net/amagan/monetize-your-ap-is-and-datasets-or-make-them-available-as-open-data?related=1)
 * [How to use FIWARE-lab](http://www.slideshare.net/flopezaguilar/setting-up-your-virtual-infrastructure-using-fi-lab-cloud-32388357?related=3)
 
-## Videos (from FRACTALS accelerator):
+## Videos:
 * [Start your business with FIWARE](https://www.youtube.com/playlist?list=PLR9elAI9JscTRPzMcDfGcyZ3fjtbOhVkO)
 * [Tutorials](https://www.youtube.com/watch?v=M0plEExFQgI&list=PLR9elAI9JscSOuSnwIkGzSVW1QKgfDk6d)
 * [What is the FIWARE lab and how to use it](https://www.youtube.com/watch?v=aBKgcBFJzek&list=PLR9elAI9JscS9ob4U0TssbLaX6U_Rbc3Z)
